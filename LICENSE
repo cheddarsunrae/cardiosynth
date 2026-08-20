@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Cheddar SunRae Logistics Inc
+Copyright (c) 2026 Cheddar SunRae Logistics Inc.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+NOT A MEDICAL DEVICE. This software generates synthetic data for algorithm
+development, testing and education. It must not be used for clinical decision
+making, and its output must never be presented as a recording from a patient.

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cardiosynth"
+version = "0.1.0"
+description = "Physiologically-modelled synthetic 12-lead and 3-lead ECG generation"
+readme = "README.md"
+license = {file = "LICENSE"}
+authors = [{name = "Cheddar SunRae Logistics Inc."}]
+keywords = ["ecg", "electrocardiogram", "synthetic-data", "physiology", "vcg"]
+classifiers = [
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.7"]
+dev = ["pytest>=7", "matplotlib>=3.7", "pandas>=2.0"]
+
+[tool.setuptools.packages.find]
+include = ["cardiosynth*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
